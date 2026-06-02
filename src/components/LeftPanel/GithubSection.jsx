@@ -8,9 +8,9 @@ export default function GithubSection() {
             </div>
 
             <div className="github-repos">
-                <a className="repo-card" href="https://github.com/qevan91/Grand-Paris-Sud-x-Waze" target="_blank"
-                   rel="noreferrer">
-                    <div className="repo-info"><h4>Grand Paris Sud ~ Waze</h4>
+                <a className="repo-card" href="https://github.com/qevan91/Grand-Paris-Sud-x-Waze" target="_blank" rel="noreferrer" style={{ textDecoration: 'none', color: 'inherit' }}>
+                    <div className="repo-info">
+                        <h4>Grand Paris Sud ~ Waze</h4>
                         <p>
                             Ce projet s'inscrit dans le programme Connected Citizens de Waze, un échange de données
                             entre les collectivités et Waze pour améliorer la sécurité et la gestion du réseau
@@ -22,15 +22,27 @@ export default function GithubSection() {
                     </div>
                 </a>
 
-                <a className="repo-card" href="https://github.com/qevan91/Grand-Paris-Sud-x-Waze" target="_blank"
-                   rel="noreferrer">
-                    <div className="repo-info"><h4>Grand Paris Sud ~ Actes Administratifs</h4>
+                <a className="repo-card" href="https://github.com/qevan91/Grand-Paris-Sud-x-Waze" target="_blank" rel="noreferrer" style={{ textDecoration: 'none', color: 'inherit' }}>
+                    <div className="repo-info">
+                        <h4>Grand Paris Sud ~ Actes Administratifs</h4>
                         <p>
-                            Conception d'un pipeline ETL pour le traitement d'actes administratifs. Extraction OCR via Mistral AI, chunking optimisé pour la limite d'un tokken, automatisation du stockage des textes dans un CSV sur un FTP, intégration d'un système de vérication d'ID pour éviter le traitement redondant des fichiers déjà indexés et océrisés.
+                            Conception d'un pipeline ETL pour le traitement d'actes administratifs. Extraction OCR via Mistral AI, chunking optimisé pour la limite d'un token, automatisation du stockage des textes dans un CSV sur un FTP, intégration d'un système de vérification d'ID pour éviter le traitement redondant des fichiers déjà indexés et océrisés.
+                        </p>
+                    </div>
+                </a>
+
+                <a className="repo-card" href="https://github.com/qevan91/proshop-v2" target="_blank" rel="noreferrer" style={{ textDecoration: 'none', color: 'inherit' }}>
+                    <div className="repo-info">
+                        <h4>ProShop DevOps Pipeline</h4>
+                        <p>
+                            Migration complète d'une application e-commerce vers une infrastructure Cloud Ready.
+                            Mise en place de l'automatisation des déploiements via Jenkins, conteneurisation Docker,
+                            sécurisation des points d'accès via Nginx et supervision de l'état de santé des serveurs avec Prometheus et Grafana.
                         </p>
                     </div>
                 </a>
             </div>
         </div>
     );
+
 }

@@ -1,3 +1,5 @@
+import React from 'react';
+
 const WazeContent = () => (
     <>
         <p className="detail-text">
@@ -79,10 +81,8 @@ const WazeContent = () => (
                 </div>
             </div>
             <div className="btn-group">
-                <a href="https://data.grandparissud.fr/" target="_blank" rel="noreferrer" className="btn-source">Source
-                    Open Data</a>
-                <a href="https://github.com/qevan91/Grand-Paris-Sud-x-Waze" target="_blank" rel="noreferrer"
-                   className="btn-github">GitHub Repo →</a>
+                <a href="https://data.grandparissud.fr/" target="_blank" rel="noreferrer" className="btn-source">Source Open Data</a>
+                <a href="https://github.com/qevan91/Grand-Paris-Sud-x-Waze" target="_blank" rel="noreferrer" className="btn-github">GitHub Repo →</a>
             </div>
         </div>
     </>
@@ -161,16 +161,12 @@ const ScoutingContent = () => (
                 </div>
             </div>
             <div className="btn-group">
-                <a href="https://github.com/qevan91/Similarity_Player" target="_blank" rel="noreferrer"
-                   className="btn-github">
-                    Répo GitHub →
-                </a>
+                <a href="https://github.com/qevan91/Similarity_Player" target="_blank" rel="noreferrer" className="btn-github">Répo GitHub →</a>
             </div>
         </div>
     </>
 );
 
-// OCR Grand Paris Sud
 const OcerisationsContent = () => (
     <>
         <h2 className="detail-section-title" style={{ marginTop: 0 }}>Vue d'ensemble</h2>
@@ -221,9 +217,7 @@ const OcerisationsContent = () => (
                 alt="Exemple de PDF avec bannière injectée via Python"
                 className="project-img"
             />
-            <figcaption className="project-caption">Exemple de PDF image avec Watermarking temporelle injecté
-                dynamiquement
-            </figcaption>
+            <figcaption className="project-caption">Exemple de PDF image avec Watermarking temporelle injecté dynamiquement</figcaption>
         </figure>
 
         <div className="tech-doc-card" style={{marginBottom: '3rem'}}>
@@ -265,7 +259,6 @@ const OcerisationsContent = () => (
     </>
 );
 
-// PokeBouk
 const PokeboukContent = () => (
     <>
         <h2 className="detail-section-title" style={{ marginTop: 0 }}>Vue d'ensemble</h2>
@@ -317,22 +310,13 @@ const PokeboukContent = () => (
                 </div>
             </div>
             <div className="btn-group">
-                <a href="https://pokebouk.fr" target="_blank" rel="noreferrer"
-                   className="btn-github">
-                    Site Web
-                </a>
-            </div>
-            <div className="btn-group">
-                <a href="https://github.com/qevan91/PokeBouk" target="_blank" rel="noreferrer"
-                   className="btn-github">
-                    Répo GitHub
-                </a>
+                <a href="https://pokebouk.fr" target="_blank" rel="noreferrer" className="btn-github">Site Web</a>
+                <a href="https://github.com/qevan91/PokeBouk" target="_blank" rel="noreferrer" className="btn-github">Répo GitHub</a>
             </div>
         </div>
     </>
 );
 
-// F1 Predictor Bot
 const F1PredictorContent = () => (
     <>
         <h2 className="detail-section-title" style={{ marginTop: 0 }}>Vue d'ensemble</h2>
@@ -346,30 +330,18 @@ const F1PredictorContent = () => (
             <div className="tech-doc-card">
                 <h4 style={{ color: 'var(--accent)' }}>Pronostics & Automatisation</h4>
                 <ul className="tech-doc-list">
-                    <li><strong>Commandes Slash :</strong> Utilisation des commandes <code>/</code> Discord pour une
-                        expérience fluide et une réduction des erreurs de saisie.
-                    </li>
-                    <li><strong>API Jolpi :</strong> Récupération automatique des résultats officiels (Top 10 course,
-                        Qualifications, DNF).
-                    </li>
-                    <li><strong>Infos Grand Prix :</strong> Accès aux informations sur les Grands Prix et les pilotes
-                        directement via l'API.
-                    </li>
+                    <li><strong>Commandes Slash :</strong> Utilisation des commandes <code>/</code> Discord pour une expérience fluide et une réduction des erreurs de saisie.</li>
+                    <li><strong>API Jolpi :</strong> Récupération automatique des résultats officiels (Top 10 course, Qualifications, DNF).</li>
+                    <li><strong>Infos Grand Prix :</strong> Accès aux informations sur les Grands Prix et les pilotes directement via l'API.</li>
                 </ul>
             </div>
 
             <div className="tech-doc-card">
                 <h4 style={{color: 'var(--accent)'}}>Système de Points Avancé</h4>
                 <ul className="tech-doc-list">
-                    <li><strong>Multiplicateurs :</strong> Les points gagnés augmentent selon la précision et la hauteur
-                        de la position prédite.
-                    </li>
-                    <li><strong>Paris Spéciaux :</strong> Intégration de bonus annexes comme le Driver of the Day,
-                        l'apparition de la Safety Car et le pilote qui a le plus de dépassements.
-                    </li>
-                    <li><strong>Classement Dynamique :</strong> Leaderboard mis à jour automatiquement avec l'affichage
-                        des meilleurs joueurs et mentions des gagnants.
-                    </li>
+                    <li><strong>Multiplicateurs :</strong> Les points gagnés augmentent selon la précision et la hauteur de la position prédite.</li>
+                    <li><strong>Paris Spéciaux :</strong> Intégration de bonus annexes comme le Driver of the Day, l'apparition de la Safety Car et le pilote qui a le plus de dépassements.</li>
+                    <li><strong>Classement Dynamique :</strong> Leaderboard mis à jour automatiquement avec l'affichage des meilleurs joueurs et mentions des gagnants.</li>
                 </ul>
             </div>
 
@@ -394,10 +366,61 @@ const F1PredictorContent = () => (
                 </div>
             </div>
             <div className="btn-group">
-                <a href="https://github.com/qevan91/F1_Predictor_Bot_Saison_2026" target="_blank" rel="noreferrer"
-                   className="btn-github">
-                    Répo GitHub →
-                </a>
+                <a href="https://github.com/qevan91/F1_Predictor_Bot_Saison_2026" target="_blank" rel="noreferrer" className="btn-github">Répo GitHub →</a>
+            </div>
+        </div>
+    </>
+);
+
+const DevopsProshopContent = () => (
+    <>
+        <h2 className="detail-section-title" style={{ marginTop: 0 }}>Vue d'ensemble</h2>
+        <p className="detail-text">
+            Refonte complète de l'architecture d'une application e-commerce (ProShop v2, stack MERN) pour la rendre "Cloud Ready" et prête pour la production. Ce projet illustre la transition d'un déploiement manuel vulnérable vers une infrastructure DevOps automatisée, conteneurisée et hautement sécurisée.
+        </p>
+
+        <h3 className="detail-section-title">Architecture DevOps & Réalisations</h3>
+
+        <div className="tech-doc-grid">
+            <div className="tech-doc-card">
+                <h4 style={{ color: 'var(--accent)' }}>1. Conteneurisation & Reverse Proxy</h4>
+                <ul className="tech-doc-list">
+                    <li><strong>Docker & Compose :</strong> Création de Dockerfiles multi-stage optimisés pour réduire l'empreinte globale et orchestration des services (Frontend, Backend, MongoDB, Proxy) dans un réseau virtuel isolé.</li>
+                    <li><strong>Nginx :</strong> Mise en place d'un Reverse Proxy servant de point d'entrée unique (Port 80), masquant l'architecture interne et gérant dynamiquement le routage de l'API.</li>
+                </ul>
+            </div>
+
+            <div className="tech-doc-card">
+                <h4 style={{ color: 'var(--accent)' }}>2. Pipeline CI/CD (Jenkins)</h4>
+                <ul className="tech-doc-list">
+                    <li><strong>Automatisation :</strong> Conception d'un pipeline complet via <code>Jenkinsfile</code> (Pipeline as Code) relié aux Webhooks GitHub assurant l'intégration continue.</li>
+                    <li><strong>Delivery :</strong> Taggage automatique (<code>latest</code>, <code>v1.0</code>) et push sécurisé des images validées vers Docker Hub.</li>
+                </ul>
+            </div>
+
+            <div className="tech-doc-card">
+                <h4 style={{ color: 'var(--accent)' }}>3. Observabilité & DevSecOps</h4>
+                <ul className="tech-doc-list">
+                    <li><strong>Monitoring :</strong> Intégration de Prometheus pour le scraping de métriques et Grafana pour la modélisation de graphiques d'état (uptime) en temps réel.</li>
+                    <li><strong>Sécurité :</strong> Stratégie d'isolation des secrets (`.env`) et exécution régulière de scans de vulnérabilités via Trivy.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div className="project-footer" style={{marginTop: '3rem'}}>
+            <div style={{flex: '1 1 300px'}}>
+                <h3 className="section-label" style={{marginBottom: '1rem'}}>Stack Technique</h3>
+                <div className="hero-tags">
+                    <span className="tag">Docker</span>
+                    <span className="tag">Jenkins</span>
+                    <span className="tag">Nginx</span>
+                    <span className="tag">Prometheus</span>
+                    <span className="tag">Grafana</span>
+                    <span className="tag">Trivy</span>
+                </div>
+            </div>
+            <div className="btn-group">
+                <a href="https://github.com/qevan91/proshop-v2" target="_blank" rel="noreferrer" className="btn-github">Répo GitHub →</a>
             </div>
         </div>
     </>
@@ -423,5 +446,9 @@ export const projectsData = {
     'f1-predictor': {
         title: 'F1 Predictor Bot - Saison 2026',
         content: <F1PredictorContent />
+    },
+    'devops-proshop': {
+        title: 'ProShop DevOps Pipeline',
+        content: <DevopsProshopContent />
     }
 };

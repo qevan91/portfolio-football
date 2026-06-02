@@ -55,7 +55,6 @@ export default function ProjectsSection() {
                     </div>
                 </Link>
 
-                {/* NOUVEAU PROJET F1 PREDICTOR */}
                 <Link to="/projet/f1-predictor" style={{ textDecoration: 'none', color: 'inherit' }}>
                     <div className="project-card">
                         <div className="project-number">05</div>
@@ -64,6 +63,18 @@ export default function ProjectsSection() {
                         <p className="project-desc">Développement d'un bot Discord automatisé en Python pour gérer les pronostics de Formule 1. L'objectif est de créer une expérience interactive pour la communauté, intégrant la récupération automatique des données via l'API Jolpi, un système de points avec multiplicateurs (évolutif) et une interface simplifiée utilisant les commandes slash (/) de Discord.</p>
                         <div className="project-tech">
                             <span className="tech-pill">Python</span><span className="tech-pill">discord.py</span><span className="tech-pill">API REST</span><span className="tech-pill">JSON</span>
+                        </div>
+                    </div>
+                </Link>
+
+                <Link to="/projet/devops-proshop" style={{ textDecoration: 'none', color: 'inherit' }}>
+                    <div className="project-card">
+                        <div className="project-number">06</div>
+                        <div className="project-tag">⚙️ CI/CD & Cloud</div>
+                        <div className="project-title">ProShop DevOps Pipeline</div>
+                        <p className="project-desc">Transformation complète d'une application e-commerce (MERN stack) vers une architecture DevOps de production. Mise en place d'une conteneurisation Docker optimisée, d'un Reverse Proxy Nginx, et d'un pipeline d'intégration/déploiement continu (CI/CD) automatisé via Jenkins. Intégration de la supervision (Grafana/Prometheus) et application des principes DevSecOps.</p>
+                        <div className="project-tech">
+                            <span className="tech-pill">Docker</span><span className="tech-pill">Jenkins</span><span className="tech-pill">Nginx</span><span className="tech-pill">Grafana</span><span className="tech-pill">CI/CD</span>
                         </div>
                     </div>
                 </Link>
