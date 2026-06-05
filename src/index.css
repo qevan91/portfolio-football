@@ -193,7 +193,7 @@ main {
   font-weight: 600;
 }
 
-/* --- ABOUT SECTION STYLES --- */
+/* ABOUT SECTION STYLES */
 
 .scouting-report {
   background: var(--card-bg);
@@ -214,8 +214,21 @@ main {
 
 .career-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 1.5rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.tech-doc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 3rem;
 }
 
 .career-block {
@@ -298,12 +311,6 @@ main {
   grid-template-columns: 1fr;
   gap: 1.5rem;
   margin-top: 2rem;
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.2rem;
 }
 
 .contact-card {
@@ -496,13 +503,6 @@ main {
 .medallion-item strong { display: block; margin-bottom: 4px; }
 
 /* Tech Grid Cards */
-.tech-doc-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 20px;
-  margin-bottom: 3rem;
-}
-
 .tech-doc-card {
   background: rgba(0, 0, 0, 0.02);
   padding: 20px;
@@ -631,8 +631,12 @@ main {
 
 /* FOOTBALL PITCH */
 .pitch-container {
-  width: 300px; height: 420px;
-  position: relative; flex-shrink: 0;
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 300 / 420;
+  height: auto;
+  position: relative;
+  flex-shrink: 0;
 }
 
 .pitch-svg {
@@ -733,4 +737,106 @@ main {
   .projects-grid { grid-template-columns: 1fr; }
   .about-grid { grid-template-columns: 1fr; }
   .pitch-container { width: 260px; height: 360px; }
+}
+
+/* =========================================
+   RESPONSIVE DESIGN (Tablettes & Mobiles)
+========================================= */
+
+@media (max-width: 1024px) {
+  main {
+    grid-template-columns: 1fr 320px;
+  }
+  .content-panel {
+    padding: 2rem;
+  }
+}
+
+/* Mobile standard */
+@media (max-width: 860px) {
+  header {
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1.2rem;
+    text-align: center;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .content-panel {
+    padding: 1.5rem 1.2rem;
+    border-right: none;
+  }
+
+  .pitch-panel {
+    position: relative;
+    height: auto;
+    border-top: 1px solid var(--line);
+    padding: 2rem 1rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .career-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-detail-wrapper, .detail-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .project-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .section-title, .section-title2 {
+    font-size: 2rem;
+  }
+
+  .scouting-report {
+    padding: 1rem;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .career-block {
+    padding: 1rem;
+  }
+
+  .btn-group {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .btn-source, .btn-github {
+    width: 100%;
+    text-align: center;
+  }
+
+  .contact-card {
+    padding: 1.2rem;
+  }
+
+  .etl-flow {
+    flex-direction: column;
+  }
+
+  .etl-arrow {
+    transform: rotate(90deg);
+  }
 }
