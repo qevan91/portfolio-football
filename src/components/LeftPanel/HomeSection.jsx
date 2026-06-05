@@ -14,6 +14,22 @@ export default function HomeSection() {
             </p>
 
             <div style={{marginTop: '1.5rem', display: 'flex', flexDirection: 'column'}}>
+
+                <div className="hero-tags">
+                    <span style={{
+                        fontSize: '0.75rem',
+                        color: 'var(--accent)',
+                        textTransform: 'uppercase',
+                        marginRight: '10px',
+                        letterSpacing: '1px'
+                    }}>Analyse, Visualisation & ML :</span>
+                    <span className="tag">Scikit-Learn</span><span className="tag">TensorFlow</span>
+                    <span className="tag">Pickle</span><span className="tag">PowerBI</span>
+                    <span className="tag">Grafana</span><span className="tag">Excel</span>
+                    <span className="tag">Streamlit</span><span className="tag">Matplotlib</span><span
+                    className="tag">Seaborn</span>
+                </div>
+
                 <div className="hero-tags">
                     <span style={{
                         fontSize: '0.75rem',
@@ -27,6 +43,7 @@ export default function HomeSection() {
                     <span className="tag">JavaScript</span><span className="tag">TypeScript</span>
                     <span className="tag">Java</span><span className="tag">C#</span>
                 </div>
+
 
                 <div className="hero-tags">
                     <span style={{
@@ -48,10 +65,10 @@ export default function HomeSection() {
                         textTransform: 'uppercase',
                         marginRight: '10px',
                         letterSpacing: '1px'
-                    }}>Analyse & ML :</span>
-                    <span className="tag">Scikit-Learn</span><span className="tag">TensorFlow</span>
-                    <span className="tag">Pandas</span><span className="tag">Numpy</span>
-                    <span className="tag">Pickle</span>
+                    }}>DevOps & Versioning :</span>
+                    <span className="tag">GitHub</span><span className="tag">Docker</span>
+                    <span className="tag">API</span><span className="tag">Prometheus</span>
+                    <span className="tag">Jenkins</span>
                 </div>
 
                 <div className="hero-tags">
@@ -63,32 +80,9 @@ export default function HomeSection() {
                         letterSpacing: '1px'
                     }}>Architecture :</span>
                     <span className="tag">Pipeline ETL</span><span className="tag">OLTP/OLAP</span>
-                    <span className="tag">Data Lake</span>
+                    <span className="tag">Data Lake</span><span className="tag">Cloud</span>
                 </div>
 
-                <div className="hero-tags">
-                    <span style={{
-                        fontSize: '0.75rem',
-                        color: 'var(--accent)',
-                        textTransform: 'uppercase',
-                        marginRight: '10px',
-                        letterSpacing: '1px'
-                    }}>Visualisation :</span>
-                    <span className="tag">Streamlit</span><span className="tag">Matplotlib</span><span
-                    className="tag">Seaborn</span>
-                </div>
-
-                <div className="hero-tags">
-                    <span style={{
-                        fontSize: '0.75rem',
-                        color: 'var(--accent)',
-                        textTransform: 'uppercase',
-                        marginRight: '10px',
-                        letterSpacing: '1px'
-                    }}>Outils :</span>
-                    <span className="tag">GitHub</span><span className="tag">Docker</span>
-                    <span className="tag">API</span>
-                </div>
             </div>
         </div>
     );
